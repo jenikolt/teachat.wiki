@@ -28,3 +28,7 @@ Follow these rules when you write code:
 - Use descriptive variable and function/const names. Also, event functions should be named with a "handle" prefix, like "handleClick" for onClick and "handleKeyDown" for onKeyDown.
 - Implement accessibility features on elements. For example, a tag should have a tabindex="0", aria-label, on:click, and on:keydown, and similar attributes.
 - Use consts instead of functions, for example, "const toggle = () =>". Also, define a type if possible.
+
+
+промт для общей архитектуры.
+ты опытный разработчик, с богатым опытом разработки веб приложений с нуля. Опиши архитектуру приложения и этапы разработки по шагам, где бэк и фронт разделены в одном репозитории на разные папки. Внутри папки фронта так же есть разделение на разные папки, где фронтенд часть приложения реализована независимо с помощью разных технологий (например react, vue, angular, svelte и другие, не описывай их структуру). Всё приложение собирается с помощью Nx. Для бэкенда используется nestjs и postgresql, а для обмена сообщениями - websocket. Для удобства локальной разработки используется docker и docker compose, с помощью которого можно поднять сервер с бэкендом и базой данных и сервер с нужным фронтендом. Само приложение представляет из себя простую реализацию чата, где пользователь может зарегистрироваться (без email), обмениваться текстовыми сообщениями в приватных и групповых чатах. Есть простая ролевая модель, с администратором всей системы и администраторами групповых чатов.
